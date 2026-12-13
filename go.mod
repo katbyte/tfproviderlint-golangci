@@ -1,11 +1,11 @@
 module github.com/katbyte/tfproviderlint-golangci
 
-go 1.26.6
+go 1.27.0
 
 require (
 	github.com/bflad/tfproviderlint v0.31.0
 	github.com/golangci/plugin-module-register v0.1.2
-	golang.org/x/tools v0.53.0
+	golang.org/x/tools v0.54.0
 )
 
 require github.com/bflad/gopaniccheck v0.1.0 // indirect
