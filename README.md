@@ -6,7 +6,6 @@
 ![govulncheck](https://github.com/katbyte/tfproviderlint-golangci/actions/workflows/govulncheck.yaml/badge.svg)
 ![CodeQL](https://github.com/katbyte/tfproviderlint-golangci/actions/workflows/codeql-analysis.yml/badge.svg)
 [![Go Version](https://img.shields.io/github/go-mod/go-version/katbyte/tfproviderlint-golangci?color=00ADD8)](https://github.com/katbyte/tfproviderlint-golangci/blob/main/go.mod)
-[![License](https://img.shields.io/github/license/katbyte/tfproviderlint-golangci?color=blue)](https://github.com/katbyte/tfproviderlint-golangci/blob/main/LICENSE)
 
 A [golangci-lint](https://golangci-lint.run/) module plugin exposing [tfproviderlint](https://github.com/bflad/tfproviderlint)'s checks, so they run inside a custom golangci-lint binary — sharing one package-load, one config and one report stream with every other linter — instead of as a separate `tfproviderlint`/`tfproviderlintx` pass over the codebase.
 
